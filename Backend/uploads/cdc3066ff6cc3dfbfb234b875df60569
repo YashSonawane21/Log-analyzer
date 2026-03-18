@@ -1,0 +1,6 @@
+2026-03-11 10:45:32 ERROR auth-service User login failed
+2026-03-11 10:45:50 INFO api-service Request received
+2026-03-11 10:46:01 WARNING db-service Connection slow
+2026-03-11 10:46:20 ERROR db-service Database connection failed
+2026-03-11 10:47:10 ERROR api-service API timeout
+2026-03-11 10:48:00 INFO auth-service User logout

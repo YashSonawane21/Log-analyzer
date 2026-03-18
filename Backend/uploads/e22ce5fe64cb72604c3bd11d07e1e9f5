@@ -1,0 +1,16 @@
+2026-03-11 10:00:01 INFO Application started
+2026-03-11 10:01:23 WARNING Low memory detected
+2026-03-11 10:02:45 ERROR Failed to connect to database
+2026-03-11 10:03:10 INFO User logged in
+2026-03-11 10:04:55 ERROR Failed to connect to database
+2026-03-11 10:05:12 WARNING CPU usage high
+2026-03-11 10:06:40 INFO Scheduled task executed
+2026-03-11 10:07:22 ERROR File not found: config.json
+2026-03-11 10:08:15 ERROR Failed to connect to database
+2026-03-11 10:09:30 WARNING Disk space running low
+2026-03-11 10:10:05 INFO User logged out
+2026-03-11 10:11:11 ERROR File not found: config.json
+2026-03-11 10:12:33 INFO Backup completed
+2026-03-11 10:13:44 WARNING Low memory detected
+2026-03-11 10:14:55 ERROR Network timeout occurred
+2026-03-11 10:15:00 INFO Application shutdown
