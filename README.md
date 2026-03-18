@@ -1,164 +1,187 @@
-Log Analyzer - Smart Log Intelligence Tool
-🚀 Overview
+# Log Analyzer Dashboard
 
-The Log Analyzer is a web-based application designed to process and analyze large log files efficiently. It helps developers and system administrators quickly identify errors, warnings, and system behavior without manually reading thousands of log lines.
+## Overview
 
-🎯 Problem Statement
+The Log Analyzer Dashboard is a full-stack web application designed to process, analyze, and visualize system log files. It enables efficient identification of error patterns, service failures, and time-based trends, helping in faster debugging and root cause analysis.
 
-In real-world systems, applications generate massive log files containing critical information.
-Manually analyzing these logs is:
+This project reflects real-world scenarios where large volumes of log data need to be analyzed to maintain system performance and reliability.
 
-Time-consuming ⏳
+---
 
-Error-prone ❌
+## Key Features
 
-Inefficient for debugging
+* Upload and analyze log files
+* Interactive data visualization using charts
+* Error frequency analysis
+* Service-wise error distribution
+* Time-based error tracking
+* Root cause identification
+* Export reports in Excel format
+* Clean and responsive dashboard interface
 
-💡 Solution
+---
 
-This project automates the process of log analysis by:
+## Tech Stack
 
-Parsing log files
+### Frontend
 
-Categorizing log entries (ERROR, WARNING, INFO)
+* React.js
+* Axios
+* Chart.js (react-chartjs-2)
 
-Visualizing insights using charts
+### Backend
 
-Generating downloadable reports
+* Node.js
+* Express.js
+* Multer (file handling)
+* XLSX (Excel report generation)
 
-⚙️ Features
+---
 
-📁 Upload log files (.log / .txt)
+## System Architecture
 
-🔍 Automatic log parsing
+1. The user uploads a log file through the frontend interface
+2. The file is sent to the backend using an HTTP POST request
+3. The backend processes the log data:
 
-⚠️ Error, Warning, Info classification
+   * Parses each log entry
+   * Identifies log levels (ERROR, WARNING, INFO)
+   * Generates structured analytical data
+4. The processed data is returned in JSON format
+5. The frontend visualizes the data using charts and summary components
 
-📊 Interactive charts (Bar & Pie)
+---
 
-📄 Downloadable Excel report
+## Functional Modules
 
-🎨 Clean and user-friendly UI
+### Log Parsing Engine
 
-🛠️ Tech Stack
+Processes the uploaded log file line-by-line and categorizes entries based on log levels.
 
-Frontend:
+### Data Analysis
 
-HTML
+Performs:
 
-CSS
+* Error frequency computation
+* Service-level error aggregation
+* Time-based error mapping
 
-JavaScript
+### Visualization Dashboard
 
-Backend:
+Displays:
 
-Node.js
+* Bar chart for error frequency
+* Pie chart for service distribution
+* Line chart for error timeline
 
-Libraries/Tools:
+### Report Generation
 
-Chart.js (for visualization)
+Generates downloadable Excel reports including:
 
-XLSX / ExcelJS (for report generation)
+* Summary
+* Error frequency
+* Service distribution
+* Timeline
+* Root cause analysis
 
-🏗️ Project Structure
-Log-Analyzer/
-│── frontend/
-│   ├── index.html
-│   ├── style.css
-│   ├── fileupload.js
+---
+
+## Project Structure
+
+```
+Log Analyzer/
 │
-│── backend/
+├── backend/
 │   ├── server.js
-│   ├── parser.js
+│   ├── uploads/
+│   └── package.json
 │
-│── sample_logs/
-│   ├── sample.log
-│
-│── README.md
-⚡ How It Works
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   │   └── FileUpload.js
+│   │   ├── App.js
+│   │   └── index.js
+│   └── package.json
+```
 
-Upload a log file
+---
 
-System parses each line
+## Installation and Setup
 
-Identifies log levels:
+### Clone the repository
 
-ERROR
+```bash
+git clone <repository-url>
+cd Log Analyzer
+```
 
-WARNING
+### Backend setup
 
-INFO
-
-Generates:
-
-Visual charts
-
-Summary statistics
-
-Downloadable report
-
-▶️ Setup & Installation
-Prerequisites
-
-Node.js installed
-
-Steps
-# Clone the repository
-git clone https://github.com/your-username/log-analyzer.git
-
-# Navigate to project folder
-cd log-analyzer
-
-# Install dependencies
+```bash
+cd backend
 npm install
-
-# Run the server
 node server.js
+```
 
-Open browser:
+### Frontend setup
 
-http://localhost:3000
-📊 Sample Output
+```bash
+cd frontend
+npm install
+npm start
+```
 
-Error distribution chart
+---
 
-Warning trends
+## API Endpoints
 
-Summary report in Excel
+### Upload log file
 
-🔮 Future Enhancements
+POST /upload
 
-Real-time log monitoring
+### Download reports
 
-AI-based anomaly detection
+GET /download/:type
 
-Email/SMS alerts for critical errors
+---
 
-Support for multiple log formats
+## Sample Input Format
 
-🎯 Use Cases
+```
+2025-01-01 10:00:00 ERROR Database connection failed
+2025-01-01 10:05:00 WARNING Memory usage high
+2025-01-01 10:10:00 INFO Service started successfully
+```
 
-Debugging applications
+---
 
-Monitoring system performance
+## Use Cases
 
-DevOps log analysis
+* System monitoring and debugging
+* Log analysis in DevOps workflows
+* Error tracking in distributed systems
+* Performance monitoring
 
-Server health tracking
+---
 
-🤝 Contribution
+## Future Enhancements
 
-Contributions are welcome! Feel free to fork and improve the project.
+* Real-time log streaming using WebSockets
+* Integration of anomaly detection techniques
+* Authentication and role-based access control
+* Cloud deployment support
+* Handling large-scale log datasets
 
-📌 Author
+---
+
+## Author
 
 Yash Sonawane
-B.Tech Electronics & Telecommunication Engineering
+Electronics and Telecommunication Engineering
 
-⭐ Acknowledgment
+---
 
-This project was built to simplify log analysis and improve debugging efficiency in real-world systems.
+## License
 
-🏁 Conclusion
-
-The Log Analyzer transforms complex log data into meaningful insights, helping developers make faster and smarter decisions.
+This project is intended for educational and demonstration purposes.
